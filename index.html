@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <script>
+      try{var v=JSON.parse(localStorage.getItem('rimlight.profile.v1')).settings.volumes}catch(e){}
+      if(!v||v.master!==0&&v.music!==0){var l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='anonymous';l.fetchPriority='low';l.href='music/lemme-see-yo-hands-02.6d504d.mp3';document.head.append(l)}
+    </script>
+    <title>NBA-T</title>
+    <meta name="claude:search" content="NBA-T is a 3-on-3 streetball video game, arcade street basketball in the spirit of the early-2000s console classics. You pick three of thirty ballers, chain tricks, throw down superhuman dunks and race to 21 on ten neon-lit courts. Stylized 3D graphics after dark. Keyboard and mouse or gamepad, up to six people on one screen or online with everybody who has the page open." />
+    <meta name="description" content="3-on-3 streetball after dark. Thirty ballers, ten courts, local and online." />
+    <meta name="rimlight:home" content="https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0b0a12" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #0b0a12; color: #f4efe6; overflow: hidden; overscroll-behavior: none; }
+      #game { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; touch-action: none; }
+      #ui { position: fixed; inset: 0; }
+      #stop { position: fixed; inset: 0; display: grid; place-content: center; gap: 12px; padding: 32px; text-align: center; font: 500 18px/1.5 system-ui, sans-serif; background: #0b0a12; z-index: 9; }
+      #stop[hidden] { display: none; }
+      #stop b { font-size: 28px; color: #ff8a1f; }
+      .splash { --u: min(2.4px, calc(100vh / 1080), calc(100vw / 1560)); position: absolute; inset: 0; background: #07060b; }
+      .splash div { position: absolute; left: 50%; top: 50%; width: min(74vw, calc(1420 * var(--u))); transform: translate(-50%, -56%); }
+      .splash svg { display: block; overflow: visible; } .splash path { fill: #15121f; } .splash .h, .splash .c { fill: #ff8a1f; filter: drop-shadow(0 0 7px #ff8a1f); animation: splash 1.5s ease-in-out infinite alternate; } .splash .c { fill: #4fc3ff; filter: drop-shadow(0 0 7px #4fc3ff); animation-delay: -1.5s; }
+      @keyframes splash { from { opacity: 0.12; } to { opacity: 0.85; } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-7IR6YfCS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D04asImT.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="ui"><div class="splash" role="img" aria-label="NBA-T is loading"><div><svg viewBox="-6 -16 498 132"><path d="M52 0L83 0L97.2 56L105 0L136 0L122 100L91 100L76.8 44L69 100L38 100ZM145 0L205 0L220.5 18L217.1 42L203.7 52L218 64L215.2 84L197 100L131 100ZM172.8 23L170.5 39L188.5 39L192 36L193.4 26L190.8 23ZM167.5 61L165.2 77L185.2 77L189.8 73L190.9 65L187.5 61ZM268 0L300 0L316 100L290 100L286.8 80L258.8 80L250 100L224 100ZM265.8 64L284.2 64L279.3 33.3ZM332.1 49L380.1 49L377.6 67L329.6 67ZM396 0L474 0L470.4 26L446.9 26L436.5 100L405.5 100L415.9 26L392.4 26Z"/><path class="h" d="M33.2 -12L41.2 -12L44 -7L28 107L23.8 112L15.8 112L13 107L29 -7Z"/><path class="c" d="M488.2 -12L496.2 -12L499 -7L483 107L478.8 112L470.8 112L468 107L484 -7Z"/></svg></div></div></div>
+    <div id="stop" hidden></div>
+    <noscript>NBA-T needs JavaScript.</noscript>
+  </body>
+</html>
