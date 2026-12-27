@@ -20,6 +20,10 @@
   <img src="./docs/screenshot.png" alt="NBA-T splash screen — neon street court at night" width="100%" />
 </p>
 
+<p align="center">
+  <video src="./docs/brag.mp4" alt="NBA-T launch video" width="100%" controls playsinline muted loop />
+</p>
+
 ---
 
 ## 🏀 About the game
